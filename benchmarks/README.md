@@ -1,6 +1,6 @@
 # Benchmarks
 
-These scripts measure two things about AnalyticBilliard:
+These scripts measure two things about AnalyticalBilliards:
 
 - **compile time**: how long a scene takes to build, against the number of
   objects;
@@ -142,7 +142,7 @@ python benchmarks/tableScaling.py  [--results benchmarks/results/<host>]
 
 - **Colours:** each object type keeps the same colour and marker in every
   figure. The colours come from the package's Portal palette (`PORTAL_COLORS`
-  in `analyticBilliards.utils`). Shared style is in `benchPlot.py`.
+  in `analyticalBilliards.utils`). Shared style is in `benchPlot.py`.
 - **`MAX_N`:** the compile figure stops at `MAX_N` (5000), set at the top of
   `plotCompile.py`.
 - **Table columns:** throughput in Mev/s (millions of events per second) at the
@@ -188,7 +188,7 @@ event grows with `Nobj`. Gravity is g = 1.
 | `Line` | the same as `LineSeg`, with infinite lines | `stackedLines` |
 | `Portal` | a box on a floor whose side walls are `Nobj / 2` stacked portal pairs, so the box is periodic in x; `Nobj` must be even, and the floor adds one object | `portalBox` |
 
-The tables live in `analyticBilliards.commonTables` (the `benchmarks`
+The tables live in `analyticalBilliards.commonTables` (the `benchmarks`
 submodule), with `circle`, `rectangle` and `lorentzGas` used by `GPU_WORTH`.
 `benchmarkTablesExample.py`, at the repo root, draws them. The initial
 conditions and the confinement checks are in `scene.py`.

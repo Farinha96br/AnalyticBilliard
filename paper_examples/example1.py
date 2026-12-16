@@ -6,8 +6,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from pathlib import Path
 from matplotlib.ticker import MaxNLocator
-from analyticBilliards import Ellipse, Scene, compileScene
-from analyticBilliards.utils import plotScene, plotTrajectory
+from analyticalBilliards import Ellipse, Scene, compileScene
+from analyticalBilliards.utils import plotScene, plotTrajectory
 
 plt.rcParams.update({"text.usetex": True, "font.family": "serif"})
 

@@ -3,7 +3,7 @@
 Every scene keeps its particles trapped, so each makes all `iter` events, and
 each is built so that a particle only ever meets one object -- while every event
 still solves for all Nobj of them. The cost of an event then grows with Nobj.
-The scenes themselves come from analyticBilliards.commonTables; gravity g = 1.
+The scenes themselves come from analyticalBilliards.commonTables; gravity g = 1.
 
     Ellipse     Nobj nested concentric ellipses, the k-th with radii 1.5k and k.
                 Particles start inside the innermost and only ever hit it.
@@ -27,7 +27,7 @@ The scenes themselves come from analyticBilliards.commonTables; gravity g = 1.
 import numpy as np
 
 import benchCommon as bc
-from analyticBilliards import commonTables as T
+from analyticalBilliards import commonTables as T
 
 # Ellipse, ElipseArc
 A, B = 1.5, 1.0  # innermost radii; the k-th is k times these

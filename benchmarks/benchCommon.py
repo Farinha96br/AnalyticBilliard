@@ -22,9 +22,9 @@ os.environ.setdefault("AB_GPUARCH", "ccnative")   # build for this machine's GPU
 
 import numpy as np
 
-from analyticBilliards import compileScene
-from analyticBilliards.binding import _availableRAM, _estimate
-from analyticBilliards.compile import BACKENDS
+from analyticalBilliards import compileScene
+from analyticalBilliards.binding import _availableRAM, _estimate
+from analyticalBilliards.compile import BACKENDS
 
 G = 1.0
 SAVE = ["x", "y", "vx", "vy"]

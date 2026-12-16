@@ -4,9 +4,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-from analyticBilliards import compileScene
-from analyticBilliards import commonTables as T
-from analyticBilliards.utils import plotScene, plotTrajectory
+from analyticalBilliards import compileScene
+from analyticalBilliards import commonTables as T
+from analyticalBilliards.utils import plotScene, plotTrajectory
 
 OUT = Path(__file__).parent / "trajectories.png"
 

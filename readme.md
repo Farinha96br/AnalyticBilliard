@@ -1,6 +1,6 @@
-# AnalyticBilliard
+# AnalyticalBilliards
 
-AnalyticBilliard (AB) simulates two-dimensional billiards, with gravity along
+AnalyticalBilliards (AB) simulates two-dimensional billiards, with gravity along
 -y or without it. There is no time step. Between two collisions the particle
 follows a parabola (a straight line when `g = 0`) that is evaluated exactly, and
 the time of the next collision is found as the root of a polynomial of degree
@@ -63,7 +63,7 @@ A circle of radius 1 with `g = 1` and 1000 particles released from rest:
 
 ```python
 import numpy as np
-from analyticBilliards import Ellipse, Scene, compileScene
+from analyticalBilliards import Ellipse, Scene, compileScene
 
 scene = Scene(g=1.0, solidObjects=[Ellipse(0.0, 0.0, 1.0, 1.0, 0.0)])
 billiard = compileScene(scene, backend="openmp")
@@ -94,7 +94,7 @@ For escape problems, `getBasins` stores only where each particle ended, one row
 per particle, however long the run:
 
 ```python
-from analyticBilliards import LineSegment, updateScene
+from analyticalBilliards import LineSegment, updateScene
 
 scene = Scene(g=1.0, solidObjects=[Ellipse(0.0, 0.0, 1.0, 1.0, 0.0)],
               basinObjects={1: [LineSegment(-0.999, -0.05, -0.999, 0.05)],
@@ -115,10 +115,10 @@ ground in more detail.
 
 ## Ready-made tables and plotting
 
-`analyticBilliards.commonTables` builds common tables:
+`analyticalBilliards.commonTables` builds common tables:
 
 ```python
-from analyticBilliards import commonTables as T
+from analyticalBilliards import commonTables as T
 
 T.stadium(r=1.0, a=1.0)
 T.mushroom(R=1.0, w=0.5, h=1.0, offset=0.2, g=1.0)
@@ -130,7 +130,7 @@ The classic tables are `circle`, `oval`, `stadium`, `lemon`, `mushroom`,
 benchmarks are `rectangle`, `nestedEllipses`, `nestedEllipseArcs`,
 `stackedLineSegs`, `stackedLines`, `portalBox` and `lorentzGas`.
 
-`analyticBilliards.utils` has `plotScene` and `plotTrajectory` to draw a table
+`analyticalBilliards.utils` has `plotScene` and `plotTrajectory` to draw a table
 and its trajectories with matplotlib, and `toBirkoff` to get the Birkhoff
 coordinates of the collisions. [utilsExample.py](utilsExample.py) uses all
 three.

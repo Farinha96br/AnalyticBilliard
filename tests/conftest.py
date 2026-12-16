@@ -17,8 +17,8 @@ SRC = pathlib.Path(__file__).resolve().parent.parent / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
-from analyticBilliards import compileScene            # noqa: E402
-from analyticBilliards.compile import BACKENDS        # noqa: E402
+from analyticalBilliards import compileScene            # noqa: E402
+from analyticalBilliards.compile import BACKENDS        # noqa: E402
 
 import helpers                                   # noqa: E402
 

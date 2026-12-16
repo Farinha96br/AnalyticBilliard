@@ -47,11 +47,11 @@ From: ubuntu:24.04
     isort --version
 
 %labels
-    Description AnalyticBilliard, CPU backends (linear and openmp)
+    Description AnalyticalBilliards, CPU backends (linear and openmp)
     Backends    linear, openmp
 
 %help
-    AnalyticBilliard on the CPU. Provides g++ for the "linear" and "openmp"
+    AnalyticalBilliards on the CPU. Provides g++ for the "linear" and "openmp"
     backends, plus numpy, pandas, matplotlib, black and isort.
 
     Build:
@@ -61,7 +61,7 @@ From: ubuntu:24.04
         apptainer run containers/openmp.sif escapeBasins.py
 
     Anything else:
-        apptainer exec containers/openmp.sif black src/analyticBilliards/
+        apptainer exec containers/openmp.sif black src/analyticalBilliards/
         apptainer exec containers/openmp.sif python3
 
     For backend="gpu_openmp" use containers/gpu.def instead: this image has no
