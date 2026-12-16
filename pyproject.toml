@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=64"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "analyticBilliards"
 version = "0.1.0"
 description = "A fast semi-symbolic solver for gravitational (or straight) billiards"
 readme = "readme.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["numpy", "matplotlib"]
 
