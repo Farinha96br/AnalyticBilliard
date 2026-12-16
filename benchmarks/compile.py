@@ -23,11 +23,11 @@ import benchCommon as bc  # sets AB_LOG and AB_GPUARCH before the library loads
 
 import numpy as np
 
-from analyticBilliards import (Ellipse, EllipseArc, Line, LineSegment, Portal,
+from analyticalBilliards import (Ellipse, EllipseArc, Line, LineSegment, Portal,
                                Scene, codegen, compileScene)
-from analyticBilliards import compile as abCompile
-from analyticBilliards.compile import BACKENDS
-from analyticBilliards.scene import structure_hash
+from analyticalBilliards import compile as abCompile
+from analyticalBilliards.compile import BACKENDS
+from analyticalBilliards.scene import structure_hash
 
 TYPES = ["line", "lineSegment", "ellipse", "ellipseArc", "portal"]
 COLUMNS = ["objType", "N", "codegen_s", "build_s", "load_s", "so_KiB", "ok"]

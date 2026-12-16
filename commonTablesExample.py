@@ -4,8 +4,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Arc
 
-from analyticBilliards import commonTables as T
-from analyticBilliards.utils import plotScene
+from analyticalBilliards import commonTables as T
+from analyticalBilliards.utils import plotScene
 
 CM = 1 / 2.54
 plt.rcParams.update({"text.usetex": True, "font.family": "serif",

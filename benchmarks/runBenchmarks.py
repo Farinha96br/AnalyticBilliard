@@ -36,7 +36,7 @@ import time
 
 import benchCommon as bc
 
-from analyticBilliards import compile as abCompile
+from analyticalBilliards import compile as abCompile
 
 HERE = pathlib.Path(__file__).resolve().parent
 

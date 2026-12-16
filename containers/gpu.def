@@ -26,7 +26,7 @@ detect.
     export PATH=/opt/venv/bin:$PATH
     export MPLBACKEND=Agg
 
-    # src/analyticBilliards/compile.py defaults NVCXX to a hardcoded
+    # src/analyticalBilliards/compile.py defaults NVCXX to a hardcoded
     # /opt/nvidia/hpc_sdk/.../26.1/compilers/bin/nvc++ that will not exist here.
     # The bare name resolves through PATH instead, whatever the image ships
     export AB_NVCXX=nvc++
@@ -66,11 +66,11 @@ detect.
     # a gpu_openmp scene ever ends up executing on the host
 
 %labels
-    Description AnalyticBilliard, NVIDIA GPU backend (and the CPU ones)
+    Description AnalyticalBilliards, NVIDIA GPU backend (and the CPU ones)
     Backends    linear, openmp, gpu_openmp
 
 %help
-    AnalyticBilliard on an NVIDIA GPU. Provides nvc++ for backend="gpu_openmp"
+    AnalyticalBilliards on an NVIDIA GPU. Provides nvc++ for backend="gpu_openmp"
     and g++ for "linear" and "openmp", plus numpy, pandas, matplotlib, black
     and isort.
 

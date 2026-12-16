@@ -16,7 +16,7 @@ was actually running. deadTime needs its own trick, below.
 import numpy as np
 import pytest
 
-from analyticBilliards import Line, LineSegment, Scene, compileScene, updateScene
+from analyticalBilliards import Line, LineSegment, Scene, compileScene, updateScene
 
 V0 = 1.0
 

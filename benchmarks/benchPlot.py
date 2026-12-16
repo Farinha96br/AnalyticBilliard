@@ -4,7 +4,7 @@ figure, and the per-host results folder they read from.
 Colour follows the object type, never its position in a legend: a scene is
 drawn in the colour of the object it is made of, so the Ellipse scene and the
 'ellipse' compile series match. The colours are the package's own portal
-palette, PORTAL_COLORS in analyticBilliards.utils, and every series carries its
+palette, PORTAL_COLORS in analyticalBilliards.utils, and every series carries its
 own marker too, so no line is told apart by colour alone.
 """
 
@@ -19,7 +19,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 import benchCommon as bc  # noqa: E402
-from analyticBilliards.utils import PORTAL_COLORS  # noqa: E402
+from analyticalBilliards.utils import PORTAL_COLORS  # noqa: E402
 
 HERE = pathlib.Path(__file__).resolve().parent
 TEX = shutil.which("latex") is not None
