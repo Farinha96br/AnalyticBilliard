@@ -135,19 +135,7 @@ and its trajectories with matplotlib, and `toBirkoff` to get the Birkhoff
 coordinates of the collisions. [utilsExample.py](utilsExample.py) uses all
 three.
 
-## Examples and benchmarks
-
-`paper_examples/` has the examples from the paper:
-
-- `example1.py`: trajectories in a circle under gravity;
-- `escapeBasins.py`: escape basins of a circle with two exits, for about
-  3.3 million initial conditions, on the GPU;
-- `klagesDellago.py`: the diffusion coefficient of the periodic Lorentz gas
-  against the gap between discs, compared with R. Klages and C. Dellago,
-  J. Stat. Phys. 101, 145 (2000). It takes about 20 minutes, and
-  `klagesDellagoPlot.py` makes the figure.
-
-<img src="docs/escapeBasins.png" alt="Escape basins of a circle under gravity with two exits" width="400">
+## Benchmarks
 
 `benchmarks/` measures compile time, throughput, scaling with threads and
 particles, I/O cost and energy drift. See
